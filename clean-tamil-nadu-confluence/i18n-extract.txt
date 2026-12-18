@@ -1,0 +1,539 @@
+. One is for products and services. One is for prototypes. One is for community work.
+01
+02
+03
+04
+2027
+A browser record, not a confirmed seat.
+A civic gathering at India’s southern tip, where cleanliness, community and practical green ideas meet. Hosted by DRDA, Kanniyakumari District Administration.
+A cleanliness gathering should travel cleanly.
+A confluence, not a poster campaign.
+A district-hosted gathering for cleanliness, sustainable communities and practical green ideas, set in Kanniyakumari.
+A draft is a map, not a promise.
+A floor for materials, services and public learning.
+A future speaker page should show a name, a role, an organisation and the session they are actually giving. Until that exists, this site will not fill the gap with sample people.
+A limit
+A meeting place for a cleaner coast and a cleaner state.
+A photograph of a clean beach, by itself, would not be the point. The useful entry shows a place, a method and a person who will still be there next month.
+A place
+A premium expo earns trust by refusing to decorate unconfirmed partnerships. When exhibitors are confirmed, their names can sit here with the zone they actually occupy.
+A proposed flow, not a confirmed timetable.
+A proposed walk-through for tools and models that a ward, campus, market or village in Tamil Nadu could actually try.
+A public floor for green work.
+A public map of the town is available on
+A published minute-by-minute grid will appear only after dates and halls are confirmed. If you are planning travel, read the
+A second submit with the same email is refused, so an accidental double click does not create two records.
+A stall is a conversation with the district.
+A user
+A welcome from the host district, with the purpose of Thooimai Mission and Clean Kumari stated in plain language. Ceremonial detail is pending confirmation.
+ATTR alt: A bright green landscape under daylight
+ATTR alt: A bright hall with long tables prepared for a gathering
+ATTR alt: A bright interior with long shared tables
+ATTR alt: A field of solar panels at dusk
+ATTR alt: A forest path with light falling through the canopy
+ATTR alt: A green field under a bright sky
+ATTR alt: A group collaborating around a table
+ATTR alt: A microphone on a stage, with the speaker lineup still unannounced
+ATTR alt: A narrow path through dense green forest
+ATTR alt: A quiet shoreline at dawn
+ATTR alt: A seated audience in a conference hall
+ATTR alt: A seedling held carefully in two hands
+ATTR alt: A seedling held in open hands
+ATTR alt: A sunlit path through forest
+ATTR alt: An audience seated in a conference hall
+ATTR alt: Clear shallow water meeting a sandy tropical shore
+ATTR alt: Colleagues talking around a meeting table
+ATTR alt: Containers sorted by material for recovery
+ATTR alt: Dark blue ocean water with soft surface light
+ATTR alt: Dawn light on a quiet sea and shoreline
+ATTR alt: Hands cupping a young green plant
+ATTR alt: Hands holding a small green seedling
+ATTR alt: Light falling through a green forest canopy
+ATTR alt: Materials separated for recycling
+ATTR alt: Open green farmland beneath a wide sky
+ATTR alt: Open green fields under a high sky
+ATTR alt: Open sea water near a coast
+ATTR alt: People in discussion around a meeting table
+ATTR alt: People working together around a shared table
+ATTR alt: Rows of seats in a conference hall before a session
+ATTR alt: Rows of solar panels in warm evening light
+ATTR alt: Shallow coastal water from above
+ATTR alt: Shared tables in a bright public interior
+ATTR alt: Solar panels catching warm evening light
+ATTR alt: Sorted bottles and containers prepared for recycling
+ATTR alt: Sunlight through a dense green forest path
+ATTR alt: Sunrise light across a calm sea and wet sand
+ATTR alt: Turquoise coastal water seen from above
+ATTR alt: Turquoise water along a sandy coast
+ATTR alt: Wind turbines above a green hillside
+ATTR alt: Wind turbines on a green ridge
+ATTR alt: Wind turbines standing above a green landscape
+ATTR aria-label: Primary
+ATTR aria-label: Proposed expo theme map
+ATTR placeholder: 10-digit mobile or with country code
+ATTR placeholder: CTNC-2027-… or a name or email
+ATTR placeholder: Search name, email, ID, organisation
+About
+About the confluence
+About the gathering
+Accessibility arrangements inside the hall
+Actions
+Admin dashboard
+Age bands, languages and whether work must be in Tamil or English are not yet set.
+Agenda
+Agenda preview
+All categories
+All check-in states
+Alongside
+An idea fits the showcase when someone can point to a user, a place and a next step. A slide deck alone is a conversation for the roundtable, not a stall.
+Any protocol for memorial or temple visits connected to the event
+Arabian Sea
+Ask who maintains the product after the first month, whether it works in coastal weather, and which local body has already tried something like it.
+Associated
+Associated initiatives: Government of Tamil Nadu, Thooimai Mission, Clean Kumari
+Awareness tools
+Bay of Bengal
+Before you submit
+Belong
+Beside the contests, the innovation showcase is for tools and models that a town, campus or village could realistically try.
+Between sessions
+Bring the constraint with the invention.
+By air
+By rail
+By road
+Campaigns, classrooms and messages that change a habit rather than decorate a wall.
+Careful water use, coasts and public hygiene.
+Carry a bottle you can refill, take your packaging back if a bin is full, and follow local instructions at beaches and places of worship. Those are visitor manners for this event’s theme. They are not a substitute for confirmed venue rules.
+Category
+Chairs and participant lists are pending confirmation. Each table is a proposed conversation, not a published panel.
+Chairs, rapporteurs, closed or open attendance, and any communiqué are pending confirmation. These titles are proposed themes.
+Challenges for schools, wards and makers.
+Check-in
+Check-in desk
+Checked in
+Choose a category
+Circular Design Sprint
+Circular economy
+Circular products, repair and reuse.
+Citizen awareness tools
+Clean Kumari
+Clean Kumari carries the same purpose into Kanniyakumari: coasts, wards, schools and villages as part of one district effort, not a slogan left at the banner.
+Clean Kumari is the district initiative named alongside the state mission, so the gathering stays rooted in Kanniyakumari.
+Clean Tamil Nadu
+Clean Tamil Nadu Confluence 2027 is a proposed public meeting in Kanniyakumari for people who look after places, waste, water and community life.
+Clean Tamil Nadu Confluence 2027 is planned as an international-style public gathering in Kanniyakumari. It sits with the Government of Tamil Nadu, Thooimai Mission and Clean Kumari: a shared effort to talk about cleanliness in a way that is practical, local and open to new ideas.
+Clean Tamil Nadu Confluence 2027 is set in Kanniyakumari, Tamil Nadu. A specific venue will be named only when the District Administration confirms it.
+Clean Tamil Nadu Confluence 2027 · Kanniyakumari · Hosted by DRDA, Kanniyakumari District Administration
+Clean energy for public places
+Clean places, circular practice and public participation
+Clean public services
+Clean public services and local enterprises.
+Cleanliness is a public system, not a single morning.
+Cleanliness that people can see, share and continue.
+Clock times, the number of days and room names are pending confirmation. Nothing below is an official programme announcement.
+Close
+Coastal Care Challenge
+Coastal and plastic waste
+Coastal weather is hot and humid for much of the year, with a monsoon season. Pack for sun, rain and walking.
+Collection, maintenance and local enterprise.
+Collection, sorting, recovery and the gaps people already know on the ground.
+Come to compare, not only to collect leaflets.
+Community
+Community and youth
+Community enterprises
+Community leadership
+Community models
+Community participation
+Community participation is one of the nine themes of the confluence.
+Community participation, youth, schools and public awareness.
+Community volunteer
+Confirmation will be specific.
+Confluence
+Confluence 2027
+Contest rules, fees and recognition
+Contests
+Contests and innovation
+Conversations on cleanliness governance, waste systems, coasts and what local bodies can maintain. Session titles may change.
+Copy ID
+DRDA, Kanniyakumari
+DRDA, Kanniyakumari District Administration
+DRDA, Kanniyakumari District Administration hosts the confluence, with the Government of Tamil Nadu, Thooimai Mission and Clean Kumari.
+Dates
+Dates and the number of days
+Dates, capacity and the hall are pending confirmation. Submitting this form does not reserve a seat with the District Administration, and it does not send your details to a server.
+Dates, so travel days cannot be fixed from this site
+Dates, start times, the number of days, hall names and speaker assignments are pending confirmation. Do not treat this page as an official announcement.
+Delegate
+Designation
+Desk notes
+District
+District cleanliness systems
+Draft agenda
+Each card is a role, not a person. If you are looking for a named dignitary, that announcement has not been made here.
+Eligibility, submission dates, judging, prizes and intellectual property terms are pending confirmation. Registering an interest does not enter you in a contest.
+Email
+Energy for public places is one proposed expo theme, not a confirmed tender.
+Enterprise and public service
+Enterprises and public services with a product or practice relevant to waste, water, energy or maintenance. Allocation is pending.
+Environmental cleanliness
+Environmental innovation
+Environmental mission
+Event desk
+Event highlights
+Event name: Clean Tamil Nadu Confluence 2027
+Event notes
+Exhibitor
+Exhibitors
+Explore
+Explore contests
+Explore the showcase
+Export CSV
+Expressing interest stores a note in this browser’s registration list. It does not submit a proposal to DRDA, and it does not reserve floor space.
+Fewer speeches. Clearer notes.
+Filter by category
+Filter by check-in
+Find a registration. Mark arrival once.
+Five neighbourhoods of the floor.
+Five streams
+Focus
+For local volunteers and resident groups. Tell the story of one street, market or bus stop: what changed, who did the work, and what still fails on a festival week.
+For makers
+For makers, campus teams and small enterprises. Bring a repair, reuse or material idea that a market, hostel or panchayat could try without a large new building.
+For schools that want to teach cleanliness as a craft: a short film, a wall newspaper, a science exhibit or a campus routine. The studio is about public awareness that students can explain to their own families.
+For student groups, resident associations and youth clubs along the district’s shore. The spirit of the challenge is a documented clean-up or prevention idea: where waste gathers, why it gathers, and what would stop the next tide of it.
+Four kinds of conversation.
+Four movements, one gathering.
+Four proposed challenges for schools, wards and makers. They are ideas for the programme. Rules are not yet confirmed.
+Full name
+Go to registration
+Govern
+Government of Tamil Nadu
+Government of Tamil Nadu · Thooimai Mission · Clean Kumari
+Government official
+Government, district administration and local bodies.
+Green Expo
+Green livelihoods
+Green technology
+Green technology and environmental innovation that a district could trial.
+Green work, student leadership and enterprises that do not depend on a single grant cycle.
+Habits and local institutions that remain after the banners come down.
+Home
+Host
+Host: DRDA, Kanniyakumari District Administration
+Hosted by DRDA, Kanniyakumari District Administration
+How a cape district talks about waste that arrives by hand and by tide.
+How an institution might take part, once a call exists.
+How schools and youth groups speak about cleanliness so that a campaign survives the week the guests leave Kanniyakumari.
+How to read this
+Ideas with a place, a user and a next step.
+Ideas, stalls and community challenges arranged so visitors can walk and talk.
+If two people share part of a name, the search lists each match. Check the email and ID before you mark arrival.
+If you wish to be considered, use the registration form and choose the category closest to your work. That stores your interest in this browser only. It is not an application portal and it does not reach the District Administration by itself.
+If your work needs a laboratory that Kanniyakumari does not have, say so. The showcase should not pretend that every prototype is ready for a ward.
+Indian Ocean
+Innovation Showcase
+Innovation showcase
+Interest can be noted on the registration form under the exhibitor category. That note stays in this browser. It is not a contract, an invoice or a confirmed allocation.
+Interests
+International gatherings often hide the useful conversations in the corridor. This outline keeps the expo, showcase and contests inside the day, so a visitor who never enters the main hall still has a reason to come.
+Invent
+Invitation areas
+Invitations are still being shaped. This page describes the kinds of voices the confluence needs. It does not announce people.
+It is hosted by the District Rural Development Agency of the Kanniyakumari District Administration, in association with the Government of Tamil Nadu, Thooimai Mission and Clean Kumari.
+Kanniyakumari is the gathering’s home. The hall and dates are still pending confirmation.
+Kanniyakumari station is the railhead at the tip. Check Indian Railways for current trains.
+Kanniyakumari, Tamil Nadu
+Kanniyakumari, at the end of the mainland road.
+Kanniyakumari, southern tip of mainland India.
+Kanniyakumari, where the waters meet
+Keep the ID
+Keep this ID for check-in on this same browser. This confirmation is not an official admission letter, and the record is not stored on a shared server.
+Knowledge
+Knowledge pavilion
+Knowledge stalls for schools and visitors.
+Language, schools and campaigns people actually remember.
+Learning
+Leave a registration note
+Livelihoods and district development that do not treat cleanliness as an afterthought.
+Livelihoods connected to a cleaner district.
+Local bodies
+Local body representative
+Local body staff, resident leaders, teachers, researchers, exhibitors and students who can stay for a full discussion. A roundtable is not a second keynote with extra chairs.
+Marking check-in writes the time and will not overwrite it if you try again.
+Matching the filter
+Materials
+Materials and circular products
+Media
+Media and cultural partners who can explain the confluence without turning it into an advertisement. None are announced yet.
+Menu
+Mission
+Models and prototypes with a user, a place and a realistic next step.
+Name
+Name the kind of site: shore, school, bus stand, market, panchayat office, hostel.
+Name who operates it on an ordinary day, not only who designed it.
+Named for this gathering
+Nine themes
+No exhibitor, prototype or award is confirmed. This page describes the showcase the confluence intends to build.
+No logo wall, no price list, no booth map.
+No registrations match. Save one from the registration page in this same browser.
+No speaker, chair or moderator is confirmed on this website. Portraits and quotations will be published only after invitations are accepted and the host confirms them.
+No sponsor, knowledge partner, media partner or exhibitor is confirmed on this website. A logo will be added only after the host announces that partnership.
+Not checked in
+Not confirmed
+Note contest interest on the form
+Note expo interest
+Official shuttles, help desks and accredited hotels
+One email, one ID
+Open
+Open check-in
+Open floor
+Open pathways
+Open the dashboard
+Open the draft agenda
+OpenStreetMap
+Opening assembly
+Operators of recovery, repair, sanitation and local services. A stall at the expo is not the same thing as a confirmed speaking slot.
+Organisation
+Parallel rooms are a design intention, not a booked plan.
+Participant category
+Partners
+Partners, sponsors and exhibitor lists
+Partnership pathways
+Pending confirmation
+People who manage collection, drains, markets, coasts and public works, and who know which instruction survives contact with a Monday morning.
+People with a duty, a place or a method.
+Phone
+Place
+Place: Kanniyakumari, Tamil Nadu, India
+Plastic and the coast
+Policy and district practice
+Policy and practice
+Practice and research
+Practitioners in waste, water, energy and circular design whose work can be explained without a sales pitch.
+Programme
+Proposed contests ask people to show a cleaner street, a clearer public message, or a practical circular idea. Rules, eligibility and any recognition are pending confirmation.
+Proposed sequence
+Proposed small tables for people who have to make a cleaner place work after the confluence closes.
+Proposed zones
+Proposed · rules pending
+Public awareness
+Public cleanliness, local bodies and the institutions that keep a system running.
+Public communication
+Public contests
+Public leadership
+Public places, coasts and the everyday work of keeping them fit to use.
+Public rail, road and regional airports already serve the area.
+Read the full story
+Read this before you treat any line as official.
+Record showcase interest
+Record table interest
+Recover
+Recovery, repair, nursery work, public maintenance and the enterprises that employ people without depending on a single event.
+Register
+Register before you book travel
+Register someone else
+Register with agenda interest
+Register your interest
+Registration
+Registration ID
+Registration and check-in on this site are stored only in this browser. They are a demonstration, not a secure or shared registration system.
+Registration can record your interest. It does not assign you to a table.
+Registration dashboard
+Registration details
+Registration here does not reserve a seat in a named session.
+Registration received,
+Registrations in this browser
+Related showcase
+Repair, reuse and goods made to stay in circulation.
+Repair, reuse and materials that stay in use instead of becoming litter.
+Research and green technology
+Researcher
+Resident groups, self-help collectives and campaigners who already keep a place clean when nobody is watching.
+Review expo themes
+Roundtable
+Roundtable chairs are also pending confirmation.
+Roundtable discussions
+Roundtables and close
+Roundtables and reflection
+Sanitation, coasts and careful water use.
+Save registration
+Save your place in this browser, and keep your registration ID.
+Saved here only
+Saved in this browser
+Say what it cannot do. That honesty is part of the exhibition.
+School Thooimai Studios
+Schools, missions and public information. A quiet place to ask a basic question without standing in a sales aisle.
+Schools, resident groups, cooperatives and volunteer networks that already do cleanliness work in the district or elsewhere in Tamil Nadu.
+Schools, volunteers, resident groups and citizen campaigns.
+Search
+Search by registration ID, name or email
+Search by registration ID, name or email. Status is saved in this browser and a second check-in is refused.
+Search registrations
+Search to show a participant saved on this browser.
+See all proposed tables
+See invitation areas
+See the draft agenda
+Services
+Show
+Show the work, not only the slogan.
+Showcase, contests, tables.
+Showcase, expo and contests
+Six seats the programme is holding.
+Skip to content
+Smaller discussions on what a cleaner district needs after the event.
+Smaller moderated tables, then a closing reflection. Chairs, rapporteurs and any published note are pending confirmation.
+Smaller tables for decisions that need more than a speech.
+Speaker areas
+Speaker preview
+Speakers
+Speakers, chairs and moderators
+Stall allocations and the floor plan of a confirmed hall are pending. The themes below describe the expo the confluence intends to host.
+State
+State and district leadership
+Still to arrive
+Streets, markets, coasts, campuses and bus stands stay clean only when households, local bodies, schools and enterprises share the work. The confluence is designed as a place to compare that work honestly: what is already happening in Tamil Nadu, what Kanniyakumari needs, and which ideas are ready to be tried.
+Streets, shores, campuses and shared places.
+Student or youth
+Students, teachers and campus teams who can talk about awareness that lasts longer than a competition week.
+Sustainable communities
+Sustainable development
+TITLE: About · Clean Tamil Nadu Confluence 2027
+TITLE: Admin dashboard · Clean Tamil Nadu Confluence 2027
+TITLE: Agenda · Clean Tamil Nadu Confluence 2027
+TITLE: Check-in · Clean Tamil Nadu Confluence 2027
+TITLE: Clean Tamil Nadu Confluence 2027
+TITLE: Contests · Clean Tamil Nadu Confluence 2027
+TITLE: Green Expo · Clean Tamil Nadu Confluence 2027
+TITLE: Innovation Showcase · Clean Tamil Nadu Confluence 2027
+TITLE: Partners · Clean Tamil Nadu Confluence 2027
+TITLE: Registration · Clean Tamil Nadu Confluence 2027
+TITLE: Roundtable · Clean Tamil Nadu Confluence 2027
+TITLE: Speakers · Clean Tamil Nadu Confluence 2027
+TITLE: Venue &amp; Travel · Clean Tamil Nadu Confluence 2027
+Table 01 · pending
+Table 02 · pending
+Table 03 · pending
+Table 04 · pending
+Table 05 · pending
+Talk
+Technology a local body can keep
+Tell us you want to be there.
+The District Rural Development Agency of the Kanniyakumari District Administration is the host named for this gathering.
+The check-in page on this same browser can find you by that ID, your name or your email.
+The confluence is associated with the state government’s public cleanliness purpose, expressed through Thooimai Mission.
+The confluence is presented in association with the state government, as a district gathering concerned with public cleanliness and sustainable community life.
+The confluence uses the district as its setting. It has not announced that any memorial, temple or beach is the venue.
+The confluence will name its hall only when the District Administration confirms it. Until then, treat every hotel block, shuttle time and venue map as unannounced.
+The confluence would rather publish an honest ward story than a perfect one.
+The destination
+The district is known. The hall is not.
+The district is the southern tip of mainland India, known for the meeting of three seas, the sunrise and sunset viewpoints, and a working town around a place of pilgrimage. Visitors often arrive by train to Kanniyakumari or by road from regional airports.
+The eastern water at the tip.
+The expo is where visitors meet materials, services and learning stalls. The hall that would hold it is not yet confirmed.
+The expo sits next to the
+The floor is part of the agenda.
+The form records your interest on this computer only. It creates a registration ID you can use at the demonstration check-in desk. It does not reserve a confirmed seat, because dates and capacity are still pending.
+The gathering is in Kanniyakumari district, Tamil Nadu, India.
+The gathering uses the language of an international meeting — plenary, showcase, expo, roundtable — because the questions travel. The answers are expected to stay specific to this coast and this state.
+The host district, Thooimai Mission and Clean Kumari set the purpose of the gathering.
+The host is named. The sponsor wall is not.
+The host is the District Rural Development Agency of the Kanniyakumari District Administration. The state government, Thooimai Mission and Clean Kumari are the associated initiatives named for this gathering.
+The introduction
+The lineup is open. The names are not invented.
+The mission of this confluence is straightforward: public places that are cared for, waste that is treated as a resource, and communities that know how to take part. Technology belongs here only when it helps a ward, a school, a market or a coast.
+The most useful environmental innovation in a district is often small: a sorting station that fits a market lane, a repair habit for school furniture, a way to see which drain blocks after rain, a public message that people repeat correctly.
+The name follows the district. At Kanniyakumari the Arabian Sea, the Bay of Bengal and the Indian Ocean meet. The confluence borrows that image: administration, communities, students, researchers and enterprises in one conversation.
+The place
+The registration lives in this browser’s local storage. Another computer, another browser, or a cleared site-data setting will not see it.
+The roles of households, volunteers, schools and local institutions.
+The shape of a day, still without a clock.
+The showcase is a proposed walk-through of environmental innovation. Exhibitors are not yet confirmed.
+The southern water beyond the cape.
+The stage is part of the plan. The people on it are not yet confirmed.
+The subjects the programme is built around.
+The town is known for the meeting of the Arabian Sea, the Bay of Bengal and the Indian Ocean, for sunrise and sunset viewed from the cape, and for landmarks including the Vivekananda Rock Memorial, the Thiruvalluvar Statue and the Kumari Amman Temple. Boat access to the memorial depends on the sea and is not an event shuttle.
+The town is reached by road through the district. Event coaches are not confirmed.
+The western water at the tip.
+There is no confirmed number of days.
+There is no open call with a deadline on this site.
+There is no published start or end time.
+These are the intended parts of the gathering. Session timings, halls and participants remain pending confirmation.
+These pathways describe possible roles. They are not packages for sale and they have no published fee.
+These themes organise the draft agenda, the expo and the roundtables. They are the intended scope of the event, not a list of confirmed sessions.
+This dashboard reads registrations stored in this browser only. It is a demonstration. It is not a login, not a secure admin system, and not a database shared with other people or other devices.
+This desk can see only the registrations saved in this browser. It is a demonstration. It is not a secure gate and it is not shared across devices.
+This diagram is a theme map, not a measured floor plan. Stall numbers, pavilion names and exhibitor brands will be published only after the host confirms them.
+This form saves a registration in this browser and gives you an ID for the demonstration check-in desk.
+This is not a confirmed grant programme. Recognition, if any, will be announced with the final rules.
+This page shows how the confluence is intended to move. It is a working outline for visitors, not a confirmed programme.
+This website introduces the confluence. It is not an official announcement of confirmed dates, speakers, sponsors or halls.
+Thooimai Mission
+Thooimai — cleanliness — gives the gathering its civic purpose: cleaner public places, wider awareness, and habits that last after a single event day.
+Three public efforts, one district table.
+Time set aside to walk the innovation showcase, the Green Expo and the contest presentations. Visiting hours are not yet fixed.
+Tools for energy, water, monitoring and public services, chosen for local fit.
+Tools for routing, complaints, weighing waste or watching a drain — judged by maintenance, language and cost, not by a demonstration video.
+Total in this browser
+Tracks help a visitor choose a path. They are not confirmed parallel sessions with rooms and chairs.
+Tracks in view
+Travel desks, shuttles and accommodation blocks
+Travel to the district is possible by rail and road. Event shuttles are not yet confirmed.
+Travellers often use Thoothukudi, Thiruvananthapuram or Madurai, then continue by road. Transfers are not arranged on this site.
+Turn on JavaScript to save a registration. The rest of the website can still be read.
+Turn on JavaScript to search and mark check-in.
+Turn on JavaScript to view registrations saved in this browser.
+Universities, training institutes and public agencies that can contribute a session, a method or a dataset explanation. A logo is not a substitute for a useful hour.
+Until that list exists, treat every company name you may hear elsewhere as unofficial unless the host publishes it.
+Use a current public map. This photograph is coastal atmosphere, not a venue pin.
+Useful ideas, shown at human scale.
+Venue &amp; Travel
+Venue and travel
+Venue and travel notes
+Venue hall
+Venue hall and floor plan
+Venue name, hall and entry gate
+View the draft agenda
+Visitor
+Visitors
+Voices being invited. Names not yet announced.
+Voices who can speak for public cleanliness policy and for the institutions that carry Thooimai Mission and Clean Kumari into wards and villages.
+Walk the proposed expo
+Ward Cleanliness Stories
+Wards, villages, campuses and resident groups that can continue the work.
+Waste management
+Waste management and the circular economy, from household to coast.
+Waste that is dropped inland and waste that arrives by water. A cape district cannot treat these as the same problem with the same bin.
+Waste to resource
+Waste, circular economy, water, energy and green technology.
+Waste, public places, coasts and the systems local bodies actually use.
+Water
+Water and coast
+Water and sanitation
+Welcome and mission briefing
+What a local body needs on Monday: people, vehicles, disposal points, and a way to know a ward was actually served. The table is for operators as much as for policy readers.
+What belongs on the floor.
+What is settled, and what is not
+What local bodies need in order to keep a place clean after a campaign week.
+What the confluence is designed to hold.
+What you will not see yet
+When an official call is published by the host, follow that call. Until then, use the button below only as a personal record of interest.
+When names appear
+When the District Administration confirms the programme, this page should be replaced by that version. Until then:
+Who should come
+Why it exists
+With
+Year
+You can plan around
+Your demonstration registration ID is:
+Youth and education
+Youth and livelihoods
+Youth and public awareness
+Zone
+Zones help a visitor navigate. They are not booked plots.
+and the
+before you book.
+contests
+innovation showcase
+venue notes
+· Coastal photography via Unsplash · Dates, speakers, partners and halls pending confirmation
+கன்னியாகுமரி
