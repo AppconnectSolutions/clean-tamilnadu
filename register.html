@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration · Clean Tamil Nadu Confluence 2027</title>
+  <meta name="description" content="Register for Clean Tamil Nadu Confluence 2027 or submit an entry to one of the eight competitions.">
+  <meta name="theme-color" content="#0c241b">
+  <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;1,9..144,560&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-register">
+  <div class="masthead" id="masthead">
+    <div class="gov-bar">
+      <div class="wrap gov-bar-inner">
+        <p class="gov-links"><span>Government of Tamil Nadu</span><span class="sep" aria-hidden="true"></span><span>Thooimai Mission</span><span class="sep" aria-hidden="true"></span><span>Clean Kumari</span></p>
+        <p class="gov-host">Hosted by DRDA, Kanniyakumari District Administration</p>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html"><img class="brand-mark" src="assets/images/mark.svg" alt="" width="44" height="44"><span class="brand-text"><strong>Clean Tamil Nadu</strong><em>Confluence 2027</em></span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="sr-only">Menu</span></button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a><a href="about.html">About</a><a href="agenda.html">Agenda</a><a href="speakers.html">Speakers</a>
+          <div class="nav-drop"><button class="nav-drop-btn" type="button" aria-expanded="false">Programme</button><div class="nav-drop-panel"><a href="contests.html">Contests</a><a href="showcase.html">Innovation Showcase</a><a href="expo.html">Green Expo</a><a href="roundtable.html">Roundtable</a></div></div>
+          <a href="partners.html">Partners</a><a href="venue.html">Venue &amp; Travel</a>
+          <a class="btn btn-gold btn-sm nav-register" href="register.html">Register</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+  <main id="main">
+    <section class="banner">
+      <div class="banner-media"><img src="assets/images/content.gif" alt="Clean Tamil Nadu Confluence activities and registration information"></div>
+      <div class="wrap banner-inner">
+        <p class="eyebrow">Registration</p>
+        <h1>Take part in the Confluence.</h1>
+        <p class="lede">Register for the event or submit your entry to one of the eight competitions.</p>
+      </div>
+    </section>
+    <section class="section section-cream">
+      <div class="wrap reg-layout">
+        <aside class="card">
+          <p class="kicker">29–30 January 2027</p>
+          <h2>Rohini College of Engineering &amp; Technology</h2>
+          <p>Junction, Kanyakumari Main Road, near Anjugramam, Palkulam, Anjugramam, Tamil Nadu 629401, India. Opens at 9:00 AM IST.</p>
+          <p class="notice">Registrations are stored in this browser. A welcome email with your registration ID and QR code is sent to the email address you provide. This form does not reserve a confirmed place, and the registration records are not sent to event organizers.</p>
+          <p><a class="btn btn-ghost btn-sm" href="contests.html">Review the competitions</a></p>
+        </aside>
+        <div class="panel form-card">
+          <div id="register-success" class="success-panel" hidden>
+            <p class="kicker">Registration successful</p>
+            <h2>Successfully registered!</h2>
+            <p>Your registration is saved in this browser.</p>
+            <p class="muted" id="registration-email-status" aria-live="polite">Sending your welcome email...</p>
+            <button class="btn btn-ghost btn-sm" id="retry-registration-email" type="button" hidden>Retry welcome email</button>
+            <p><strong>Registration ID</strong></p>
+            <p class="reg-id" id="registration-id" aria-live="polite"></p>
+          </div>
+          <form id="register-form" class="form-grid" novalidate>
+            <p class="notice field full">Submit your details to receive a welcome email with your registration ID and QR code.</p>
+            <p id="form-banner" class="form-banner field full" role="alert" hidden></p>
+            <div class="field full">
+              <p class="kicker">Your details</p>
+              <h2 id="registration-form-title">Event registration</h2>
+              <p id="selected-competition-description">The event takes place Friday 29 – Saturday 30 January 2027. This form saves your registration in this browser and emails your name, registration ID and QR code to the address you provide. It does not reserve a confirmed place.</p>
+            </div>
+            <label class="field" data-field="fullName">
+              <span class="label">Full name <span class="req" aria-hidden="true">*</span></span>
+              <input name="fullName" type="text" autocomplete="name" required maxlength="80">
+              <span class="field-error" data-error-for="fullName"></span>
+            </label>
+            <label class="field" data-field="email">
+              <span class="label">Email <span class="req" aria-hidden="true">*</span></span>
+              <input name="email" type="email" autocomplete="email" required maxlength="120">
+              <span class="field-error" data-error-for="email"></span>
+            </label>
+            <label class="field" data-field="phone">
+              <span class="label">Phone <span class="req" aria-hidden="true">*</span></span>
+              <input name="phone" type="tel" autocomplete="tel" required maxlength="24">
+              <span class="field-error" data-error-for="phone"></span>
+            </label>
+            <label class="field" data-field="organisation">
+              <span class="label">Organisation, school or collective <span class="req" aria-hidden="true">*</span></span>
+              <input name="organisation" type="text" autocomplete="organization" required maxlength="80">
+              <span class="field-error" data-error-for="organisation"></span>
+            </label>
+            <label class="field" data-field="designation">
+              <span class="label">Designation or role <span class="req" aria-hidden="true">*</span></span>
+              <input name="designation" type="text" required maxlength="80">
+              <span class="field-error" data-error-for="designation"></span>
+            </label>
+            <label class="field" data-field="category">
+              <span class="label">Participant category <span class="req" aria-hidden="true">*</span></span>
+              <select name="category" required>
+                <option value="">Choose a category</option>
+                <option>Delegate</option>
+                <option>Government official</option>
+                <option>Local body representative</option>
+                <option>Student or youth</option>
+                <option>Researcher</option>
+                <option>Exhibitor</option>
+                <option>Community volunteer</option>
+                <option>Media</option>
+                <option>Visitor</option>
+              </select>
+              <span class="field-error" data-error-for="category"></span>
+            </label>
+            <fieldset class="field full interest-fieldset" data-field="interests">
+              <legend class="label">Areas of interest <span class="req" aria-hidden="true">*</span></legend>
+              <div class="checks">
+                <label class="check"><input type="checkbox" name="interests" value="Waste management"> Waste management</label>
+                <label class="check"><input type="checkbox" name="interests" value="Sanitation"> Sanitation</label>
+                <label class="check"><input type="checkbox" name="interests" value="Circular economy"> Circular economy</label>
+                <label class="check"><input type="checkbox" name="interests" value="Community action"> Community action</label>
+              </div>
+              <span class="field-error" data-error-for="interests"></span>
+            </fieldset>
+
+            <fieldset class="field full competition-fields" data-competition="short-film" hidden disabled>
+              <legend>Short Film Competition entry</legend>
+              <label class="field" data-field="filmTitle"><span class="label">Film title <span class="req" aria-hidden="true">*</span></span><input name="filmTitle" type="text" required maxlength="120"><span class="field-error" data-error-for="filmTitle"></span></label>
+              <label class="field" data-field="filmLanguage"><span class="label">Film language <span class="req" aria-hidden="true">*</span></span><select name="filmLanguage" required><option value="">Choose a language</option><option>Tamil</option><option>Malayalam</option><option>English</option></select><span class="field-error" data-error-for="filmLanguage"></span></label>
+              <label class="field full" data-field="filmLink"><span class="label">Film link (YouTube or Google Drive) <span class="req" aria-hidden="true">*</span></span><input name="filmLink" type="url" required placeholder="https://"><span class="field-error" data-error-for="filmLink"></span></label>
+            </fieldset>
+            <fieldset class="field full competition-fields" data-competition="reels" hidden disabled>
+              <legend>Reels Competition entry</legend>
+              <label class="field" data-field="reelPlatform"><span class="label">Publishing platform <span class="req" aria-hidden="true">*</span></span><select name="reelPlatform" required><option value="">Choose a platform</option><option>Instagram</option><option>YouTube</option><option>Other</option></select><span class="field-error" data-error-for="reelPlatform"></span></label>
+              <label class="field" data-field="socialHandle"><span class="label">Account handle <span class="req" aria-hidden="true">*</span></span><input name="socialHandle" type="text" required maxlength="100"><span class="field-error" data-error-for="socialHandle"></span></label>
+              <label class="field full" data-field="reelLink"><span class="label">Published reel link <span class="req" aria-hidden="true">*</span></span><input name="reelLink" type="url" required placeholder="https://"><span class="field-error" data-error-for="reelLink"></span></label>
+            </fieldset>
+            <fieldset class="field full competition-fields" data-competition="cleanathon" hidden disabled>
+              <legend>Cleanathon 2027 team entry</legend>
+              <label class="field" data-field="teamName"><span class="label">Team name <span class="req" aria-hidden="true">*</span></span><input name="teamName" type="text" required maxlength="100"><span class="field-error" data-error-for="teamName"></span></label>
+              <label class="field" data-field="teamMembers"><span class="label">Team member names (include captain, up to 4 people) <span class="req" aria-hidden="true">*</span></span><textarea name="teamMembers" required maxlength="500"></textarea><span class="field-error" data-error-for="teamMembers"></span></label>
+            </fieldset>
+            <fieldset class="field full competition-fields" data-competition="plastathon" hidden disabled>
+              <legend>Plastathon 2027 team entry</legend>
+              <label class="field" data-field="teamName"><span class="label">Team name <span class="req" aria-hidden="true">*</span></span><input name="teamName" type="text" required maxlength="100"><span class="field-error" data-error-for="teamName"></span></label>
+              <label class="field" data-field="productName"><span class="label">Product name <span class="req" aria-hidden="true">*</span></span><input name="productName" type="text" required maxlength="120"><span class="field-error" data-error-for="productName"></span></label>
+              <label class="field" data-field="teamMembers"><span class="label">Team member names (include captain, up to 6 people) <span class="req" aria-hidden="true">*</span></span><textarea name="teamMembers" required maxlength="600"></textarea><span class="field-error" data-error-for="teamMembers"></span></label>
+              <label class="field" data-field="productDescription"><span class="label">Describe the product and discarded plastic used <span class="req" aria-hidden="true">*</span></span><textarea name="productDescription" required maxlength="1200"></textarea><span class="field-error" data-error-for="productDescription"></span></label>
+            </fieldset>
+            <fieldset class="field full competition-fields" data-competition="cultural" hidden disabled>
+              <legend>Cultural Competitions entry</legend>
+              <label class="field" data-field="participantCategory"><span class="label">Category <span class="req" aria-hidden="true">*</span></span><select name="participantCategory" required><option value="">Choose a category</option><option>School</option><option>College</option><option>General public</option></select><span class="field-error" data-error-for="participantCategory"></span></label>
+              <label class="field" data-field="performanceType"><span class="label">Performance type <span class="req" aria-hidden="true">*</span></span><input name="performanceType" type="text" required maxlength="100" placeholder="Dance, song, theatre, etc."><span class="field-error" data-error-for="performanceType"></span></label>
+              <label class="field" data-field="performanceTitle"><span class="label">Performance title <span class="req" aria-hidden="true">*</span></span><input name="performanceTitle" type="text" required maxlength="120"><span class="field-error" data-error-for="performanceTitle"></span></label>
+              <label class="field" data-field="performerCount"><span class="label">Number of performers <span class="req" aria-hidden="true">*</span></span><input name="performerCount" type="number" min="1" max="100" required><span class="field-error" data-error-for="performerCount"></span></label>
+            </fieldset>
+            <fieldset class="field full competition-fields" data-competition="model-un" hidden disabled>
+              <legend>Clean Tamil Nadu Model UN team application</legend>
+              <label class="field" data-field="institutionLevel"><span class="label">Institution level <span class="req" aria-hidden="true">*</span></span><select name="institutionLevel" required><option value="">Choose a level</option><option>School</option><option>College</option></select><span class="field-error" data-error-for="institutionLevel"></span></label>
+              <label class="field" data-field="district"><span class="label">District <span class="req" aria-hidden="true">*</span></span><input name="district" type="text" required maxlength="100"><span class="field-error" data-error-for="district"></span></label>
+              <label class="field" data-field="delegateCount"><span class="label">Number of delegates <span class="req" aria-hidden="true">*</span></span><input name="delegateCount" type="number" min="1" max="12" required><span class="field-error" data-error-for="delegateCount"></span></label>
+              <label class="field" data-field="munExperience"><span class="label">Team's Model UN experience <span class="req" aria-hidden="true">*</span></span><select name="munExperience" required><option value="">Choose an option</option><option>First time</option><option>Some experience</option><option>Experienced</option></select><span class="field-error" data-error-for="munExperience"></span></label>
+              <label class="field full" data-field="screeningResponse"><span class="label">Why should your team be selected? <span class="req" aria-hidden="true">*</span></span><textarea name="screeningResponse" required maxlength="1200"></textarea><span class="field-error" data-error-for="screeningResponse"></span></label>
+              <label class="check field full" data-field="munDeclaration"><input name="munDeclaration" type="checkbox" required><span>I confirm that our institution is submitting one team application and the details are accurate. <span class="req" aria-hidden="true">*</span></span><span class="field-error" data-error-for="munDeclaration"></span></label>
+            </fieldset>
+            <fieldset class="field full competition-fields" data-competition="idea-presentation" hidden disabled>
+              <legend>Idea Presentation team entry</legend>
+              <label class="field" data-field="teamName"><span class="label">Team name <span class="req" aria-hidden="true">*</span></span><input name="teamName" type="text" required maxlength="100"><span class="field-error" data-error-for="teamName"></span></label>
+              <label class="field" data-field="ideaTitle"><span class="label">Idea title <span class="req" aria-hidden="true">*</span></span><input name="ideaTitle" type="text" required maxlength="120"><span class="field-error" data-error-for="ideaTitle"></span></label>
+              <label class="field full" data-field="ideaSummary"><span class="label">One-page idea summary <span class="req" aria-hidden="true">*</span></span><textarea name="ideaSummary" required maxlength="2500"></textarea><span class="field-error" data-error-for="ideaSummary"></span></label>
+            </fieldset>
+            <fieldset class="field full competition-fields" data-competition="startup-pitch" hidden disabled>
+              <legend>Startup Innovation Pitch entry</legend>
+              <label class="field" data-field="startupName"><span class="label">Startup or team name <span class="req" aria-hidden="true">*</span></span><input name="startupName" type="text" required maxlength="120"><span class="field-error" data-error-for="startupName"></span></label>
+              <label class="field" data-field="productName"><span class="label">Product or service name <span class="req" aria-hidden="true">*</span></span><input name="productName" type="text" required maxlength="120"><span class="field-error" data-error-for="productName"></span></label>
+              <label class="field" data-field="startupStage"><span class="label">Startup stage <span class="req" aria-hidden="true">*</span></span><select name="startupStage" required><option value="">Choose a stage</option><option>Idea</option><option>Prototype</option><option>Early-stage</option><option>Operating</option></select><span class="field-error" data-error-for="startupStage"></span></label>
+              <label class="field full" data-field="pitchSummary"><span class="label">Short pitch summary <span class="req" aria-hidden="true">*</span></span><textarea name="pitchSummary" required maxlength="1500"></textarea><span class="field-error" data-error-for="pitchSummary"></span></label>
+              <label class="field full" data-field="deckLink"><span class="label">Pitch deck link (optional)</span><input name="deckLink" type="url" placeholder="https://"><span class="field-error" data-error-for="deckLink"></span></label>
+            </fieldset>
+            <p class="field full"><button class="btn btn-forest" type="submit">Register</button></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img class="brand-mark" src="assets/images/mark.svg" alt="" width="44" height="44"><span class="brand-text"><strong>Clean Tamil Nadu</strong><em>Confluence 2027</em></span></a>
+        <p>A district-hosted gathering for cleanliness, sustainable communities and practical green ideas, set in Kanniyakumari.</p>
+      </div>
+      <div><h2>Explore</h2><a href="about.html">About</a><a href="agenda.html">Agenda</a><a href="speakers.html">Speakers</a><a href="partners.html">Partners</a><a href="venue.html">Venue &amp; Travel</a></div>
+      <div><h2>Programme</h2><a href="contests.html">Contests</a><a href="showcase.html">Innovation Showcase</a><a href="expo.html">Green Expo</a><a href="roundtable.html">Roundtable</a></div>
+      <div><h2>Event desk</h2><a href="register.html">Registration</a><a href="checkin.html">Check-in</a><a href="admin.html">Admin dashboard</a><p class="fine">Registration and check-in details are saved locally in this browser and are not submitted to event organizers.</p></div>
+    </div>
+    <div class="wrap footer-base">
+      <p>Clean Tamil Nadu Confluence 2027 · Rohini College of Engineering &amp; Technology, Junction, Kanyakumari Main Road, near Anjugramam, Palkulam, Anjugramam, Tamil Nadu 629401, India · 29–30 January 2027</p>
+      <p>© <span data-year>2027</span> · Opens at 9:00 AM IST · Programme details, venue hall, speakers and partners will be announced as confirmed</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/dict-ta.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

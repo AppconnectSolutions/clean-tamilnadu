@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin dashboard · Clean Tamil Nadu Confluence 2027</title>
+  <meta name="description" content="Demonstration dashboard for registrations stored in this browser for Clean Tamil Nadu Confluence 2027.">
+  <meta name="theme-color" content="#0c241b">
+  <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;1,9..144,560&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="masthead" id="masthead">
+    <div class="gov-bar">
+      <div class="wrap gov-bar-inner">
+        <p class="gov-links"><span>Government of Tamil Nadu</span><span class="sep" aria-hidden="true"></span><span>Thooimai Mission</span><span class="sep" aria-hidden="true"></span><span>Clean Kumari</span></p>
+        <p class="gov-host">Hosted by DRDA, Kanniyakumari District Administration</p>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html"><img class="brand-mark" src="assets/images/mark.svg" alt="" width="44" height="44"><span class="brand-text"><strong>Clean Tamil Nadu</strong><em>Confluence 2027</em></span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="sr-only">Menu</span></button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a><a href="about.html">About</a><a href="agenda.html">Agenda</a><a href="speakers.html">Speakers</a>
+          <div class="nav-drop"><button class="nav-drop-btn" type="button" aria-expanded="false">Programme</button><div class="nav-drop-panel"><a href="contests.html">Contests</a><a href="showcase.html">Innovation Showcase</a><a href="expo.html">Green Expo</a><a href="roundtable.html">Roundtable</a></div></div>
+          <a href="partners.html">Partners</a><a href="venue.html">Venue &amp; Travel</a>
+          <a class="btn btn-gold btn-sm nav-register" href="register.html">Register</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+  <main id="main">
+    <section id="admin-login" class="section section-cream" aria-labelledby="admin-login-title">
+      <div class="wrap">
+        <p class="kicker">Admin access</p>
+        <h1 id="admin-login-title" class="block-title">Sign in to the dashboard</h1>
+        <form id="admin-login-form" class="form-grid admin-login-form" novalidate>
+          <p id="admin-login-error" class="form-banner" role="alert" hidden></p>
+          <label class="field">
+            <span class="label">Username</span>
+            <input name="username" type="text" autocomplete="username" required>
+          </label>
+          <label class="field">
+            <span class="label">Password</span>
+            <input name="password" type="password" autocomplete="current-password" required>
+          </label>
+          <p class="admin-login-submit"><button class="btn btn-forest" type="submit" disabled>Sign in</button></p>
+        </form>
+        <noscript><p class="notice">JavaScript is required to unlock the dashboard. No credentials have been submitted.</p></noscript>
+      </div>
+    </section>
+    <section id="admin-registrations" class="section section-cream" hidden>
+      <div class="wrap">
+        <p class="kicker">Event desk</p>
+        <h1 class="block-title">Registration dashboard</h1>
+        <p class="notice">This dashboard displays event registrations and competition entries saved in this browser only. It is a local tool, not a secure shared organizer system.</p>
+        <noscript><p class="notice">Turn on JavaScript to view registrations saved in this browser.</p></noscript>
+        <div class="stats">
+          <article class="stat"><b id="stat-total">0</b><span>Total in this browser</span></article>
+          <article class="stat"><b id="stat-shown">0</b><span>Matching the filter</span></article>
+          <article class="stat"><b id="stat-in">0</b><span>Checked in</span></article>
+          <article class="stat"><b id="stat-out">0</b><span>Not checked in</span></article>
+        </div>
+        <div class="toolbar">
+          <label class="sr-only" for="admin-search">Search registrations</label>
+          <input id="admin-search" type="search" placeholder="Search name, email, ID, organisation or competition">
+          <label class="sr-only" for="admin-category">Filter by category</label>
+          <select id="admin-category">
+            <option value="all">All categories</option>
+            <option>Delegate</option>
+            <option>Government official</option>
+            <option>Local body representative</option>
+            <option>Student or youth</option>
+            <option>Researcher</option>
+            <option>Exhibitor</option>
+            <option>Community volunteer</option>
+            <option>Media</option>
+            <option>Visitor</option>
+          </select>
+          <label class="sr-only" for="admin-status">Filter by check-in</label>
+          <select id="admin-status">
+            <option value="all">All check-in states</option>
+            <option value="in">Checked in</option>
+            <option value="out">Not checked in</option>
+          </select>
+          <button class="btn btn-forest btn-sm" id="export-csv" type="button">Export CSV</button>
+          <a class="btn btn-ghost btn-sm" href="checkin.html">Open check-in</a>
+          <button class="btn btn-ghost btn-sm" id="admin-logout" type="button">Sign out</button>
+        </div>
+        <div class="table-wrap">
+          <table class="rows">
+            <thead>
+              <tr>
+                <th>Registration ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Category</th>
+                <th>Competition</th>
+                <th>Check-in</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="reg-rows"></tbody>
+          </table>
+          <p id="admin-empty" class="empty" hidden>No registrations match. Save one from the registration page in this same browser.</p>
+        </div>
+      </div>
+    </section>
+    <section id="mun-admin-section" class="section section-paper" aria-labelledby="mun-admin-title" hidden>
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Model UN</p>
+            <h2 id="mun-admin-title">Applications saved in this browser</h2>
+          </div>
+          <p>These records are not sent to organizers or available on other devices. Anyone with access to this browser can view them.</p>
+        </div>
+        <p id="mun-admin-error" class="notice" role="alert" hidden></p>
+        <div class="table-wrap">
+          <table class="rows">
+            <thead>
+              <tr>
+                <th>Reference</th>
+                <th>Institution</th>
+                <th>Level</th>
+                <th>District</th>
+                <th>Coordinator</th>
+                <th>Team details</th>
+                <th>Saved</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="mun-admin-rows"></tbody>
+          </table>
+          <p id="mun-admin-empty" class="empty" hidden>No Model UN applications are saved in this browser.</p>
+        </div>
+      </div>
+    </section>
+    <dialog id="detail-dialog" aria-labelledby="detail-title">
+      <div class="dialog-body">
+        <header>
+          <h2 id="detail-title">Registration details</h2>
+          <button class="btn btn-ghost btn-sm" id="close-dialog" type="button">Close</button>
+        </header>
+        <dl class="detail-list" id="detail-body"></dl>
+      </div>
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img class="brand-mark" src="assets/images/mark.svg" alt="" width="44" height="44"><span class="brand-text"><strong>Clean Tamil Nadu</strong><em>Confluence 2027</em></span></a>
+        <p>A district-hosted gathering for cleanliness, sustainable communities and practical green ideas, set in Kanniyakumari.</p>
+      </div>
+      <div><h2>Explore</h2><a href="about.html">About</a><a href="agenda.html">Agenda</a><a href="speakers.html">Speakers</a><a href="partners.html">Partners</a><a href="venue.html">Venue &amp; Travel</a></div>
+      <div><h2>Programme</h2><a href="contests.html">Contests</a><a href="showcase.html">Innovation Showcase</a><a href="expo.html">Green Expo</a><a href="roundtable.html">Roundtable</a></div>
+      <div><h2>Event desk</h2><a href="register.html">Registration</a><a href="checkin.html">Check-in</a><a href="admin.html">Admin dashboard</a><p class="fine">Registration and check-in details are saved locally in this browser and are not submitted to event organizers.</p></div>
+    </div>
+    <div class="wrap footer-base">
+      <p>Clean Tamil Nadu Confluence 2027 · Rohini College of Engineering &amp; Technology, Junction, Kanyakumari Main Road, near Anjugramam, Palkulam, Anjugramam, Tamil Nadu 629401, India · 29–30 January 2027</p>
+      <p>© <span data-year>2027</span> · Opens at 9:00 AM IST · Programme details, venue hall, speakers and partners will be announced as confirmed</p>
+    </div>
+  </footer>
+  <script src="js/dict-ta.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/mun-registration.js"></script>
+</body>
+</html>
