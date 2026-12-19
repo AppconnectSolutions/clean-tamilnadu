@@ -272,10 +272,25 @@
         }
 
         const qrAttachment = createQrAttachment(record.id);
+        const competitionName = record.competitionName || "Event registration";
+        const competitionDetails = Object.keys(record.competitionDetails || {}).map(function (key) {
+          const value = record.competitionDetails[key];
+          if (value === "" || value === null || typeof value === "undefined") return "";
+          return key + ": " + (typeof value === "boolean" ? (value ? "Yes" : "No") : value);
+        }).filter(Boolean);
+        if (!competitionDetails.length && record.interests && record.interests.length) {
+          competitionDetails.push("Areas of interest: " + record.interests.join(", "));
+        }
         const response = await window.emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, {
           to_email: record.email,
           to_name: record.fullName,
+          participant_name: record.fullName,
           reference_id: record.id,
+          registration_id: record.id,
+          competition_name: competitionName,
+          competition_details: competitionDetails.join("\n") || "No additional details provided.",
+          thank_you_message: "Thank you, " + record.fullName + ", for registering for " + competitionName + ". We look forward to welcoming you to Clean Tamil Nadu Confluence 2027.",
+          qr_code_url: qrAttachment,
           qr_attachment: qrAttachment
         });
         if (!response || response.status < 200 || response.status >= 300) {

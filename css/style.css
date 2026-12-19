@@ -968,8 +968,8 @@ body.home .masthead.scrolled .brand-text em { color: var(--gold-deep); }
 .page-contests .contests-hero .banner-media::after { background: transparent; }
 
 .contest-hero-date {
-  left: max(20px, calc((100vw - var(--wrap)) / 2));
-  right: auto;
+  left: auto;
+  right: max(8%, calc((100vw - var(--wrap)) / 2));
   bottom: 11%;
   color: var(--gold-bright);
 }
